@@ -1,0 +1,1 @@
+Host files on Github, query those files, share analysis, audit workflows amongst groups, acheive consensus between disparate groups, transparent workflows: https://github.com/opetchey/RREEBES/wiki/Reading-data-and-code-from-an-online-github-repository
