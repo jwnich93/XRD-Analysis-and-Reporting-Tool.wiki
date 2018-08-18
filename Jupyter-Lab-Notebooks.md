@@ -10,3 +10,5 @@ world.
 **Clarity** : Analysis is fully transparent and clear, no more hidden queries or clicks, its all right above the output so you can audit effortlessly, and enable more peer reviewed publications.
 
 How to host Jupyter Notebooks on Jupyter Lab : https://reproducible-science-curriculum.github.io/sharing-RR-Jupyter/01-sharing-github/ 
+
+Jupyter Lab Documentation: https://jupyterlab.readthedocs.io/en/stable/ 
