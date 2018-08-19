@@ -1,4 +1,4 @@
-### Date: 8/19/18
+image::https://github.com/jwnich93/XRD-Analysis-and-Reporting-Tool/blob/master/Capture.PNG[Image]### Date: 8/19/18
 
 ### Name: Jesse Nicholson
 
