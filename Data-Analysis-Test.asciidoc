@@ -1,0 +1,11 @@
+### Date: 8/19/18
+
+### Name: Jesse Nicholson
+
+Using Jupyter Lab Notebook, Pandas, and Glob Python Packages, i was able to combine all files included in a X Ray Diffraction Laboratory Test.  
+
+Total rows are 122,927.  Using Pandas, total memory usage is 270 MB.
+
+A preliminary Graph was made using Matplotlib.  See file named XRD_Data_Munging_Test_Read.ipynb.
+
+
