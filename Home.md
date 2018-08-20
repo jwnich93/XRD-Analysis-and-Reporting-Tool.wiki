@@ -1,4 +1,4 @@
-See the pages box to the right for all the docs ---- >
+![Heat Map](https://github.com/jwnich93/XRD-Analysis-and-Reporting-Tool/blob/master/Heat%20Map%20Example.PNG)See the pages box to the right for all the docs ---- >
 
 Table of Contents
 
