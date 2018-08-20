@@ -10,6 +10,11 @@ GSAS -II https://subversion.xray.aps.anl.gov/trac/pyGSAS
 
 Xarray - http://xarray.pydata.org/en/stable/ 
 
+Graphing
+
+Plotly - https://plot.ly/python/scientific-charts/ 
+
+
 
 
 
