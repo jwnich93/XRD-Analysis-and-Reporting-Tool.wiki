@@ -5,7 +5,7 @@
 * Inter oper-ability with Pandas
 
 ### Example
-# like in pandas, values is a numpy array that you can modify in-place
+ like in pandas, values is a numpy array that you can modify in-place
 In [8]: data.values
 Out[8]: 
 array([[-1.295,  0.414,  0.277],
@@ -19,6 +19,6 @@ Out[10]:
 Coordinates:
   * x        (x) <U1 'a' 'b'
 
-# you can use this dictionary to store arbitrary metadata
+ you can use this dictionary to store arbitrary metadata
 In [11]: data.attrs
 Out[11]: OrderedDict()
